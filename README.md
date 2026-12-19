@@ -1,6 +1,7 @@
 # KETOAN HƯỚNG DẪN
 
-Bản mới nhất: https://github.com/ducminhng12-blip/KETOAN/releases/download/1.0.1/day-xml-ketoan.rar
+Bản gốc:https://github.com/ducminhng12-blip/KETOAN/releases/download/1.0.0/day-xml-ketoan.rar
+Bản update mới nhất: https://github.com/ducminhng12-blip/KETOAN/releases/download/1.0.1/day-xml-ketoan.rar
 
 
 # Hướng dẫn cài đặt: 
